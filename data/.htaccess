@@ -1,0 +1,2 @@
+# The counter file is not for visitors (Apache).
+Require all denied
